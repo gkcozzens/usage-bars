@@ -1,0 +1,1 @@
+{ "name": "usage-bars", "version": "0.1.0", "description": "Session (5-hour) and weekly usage as two live bars in a small widget", "types": "./types/index.d.ts" }
